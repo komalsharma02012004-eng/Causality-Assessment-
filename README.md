@@ -1,7 +1,7 @@
 
 # Causality Assessment (Task 3)
 
-**Name:** [Komal Sharma], B.Pharm, DIPSAR
+**Name:** Komal Sharma, B.Pharm, DIPSAR
 
 ## Case A: Raj , Naranjo Scale
 Amoxicillin 500 mg TID started 01-Jun-2021. Itchy rashes on 02-Jun.
