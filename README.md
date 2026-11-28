@@ -3,7 +3,7 @@
 
 **Name:** [Komal Sharma], B.Pharm, DIPSAR
 
-## Case A: Raj (video exercise), Naranjo Scale
+## Case A: Raj , Naranjo Scale
 Amoxicillin 500 mg TID started 01-Jun-2021. Itchy rashes on 02-Jun.
 Dose reduced to 250 mg on 03-Jun. Rash disappeared 04-Jun. Dose
 increased to 500 mg on 05-Jun. Rash reappeared 06-Jun.
